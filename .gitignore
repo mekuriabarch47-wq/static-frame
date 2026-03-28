@@ -16,4 +16,4 @@ dist
 *.diff
 
 # Wing
-*.wp[ur]
+*.wp[ur]coverage.xml
